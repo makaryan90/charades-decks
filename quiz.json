@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-07-21T00:00:00.000Z",
+  "version": 2,
+  "updatedAt": "2026-12-06T12:00:25.734Z",
   "packs": [
     {
       "id": "sayit-video-games",
@@ -8,20 +8,456 @@
       "emoji": "🎮",
       "kind": "text",
       "entries": [
-        { "answer": "Minecraft", "clues": ["build with blocks", "creepers explode", "survival and creative mode"] },
-        { "answer": "Fortnite", "clues": ["the Battle Bus", "build walls fast", "Victory Royale"] },
-        { "answer": "Among Us", "clues": ["find the impostor", "emergency meeting", "'red is kinda sus'"] },
-        { "answer": "The Legend of Zelda", "clues": ["Link versus Ganon", "the Master Sword", "the kingdom of Hyrule"] },
-        { "answer": "Grand Theft Auto", "clues": ["open-world crime", "steal any car", "Los Santos"] },
-        { "answer": "Super Mario", "clues": ["a plumber in red", "stomps Goombas", "saves Princess Peach"] },
-        { "answer": "Call of Duty", "clues": ["first-person shooter", "Warzone", "a yearly military franchise"] },
-        { "answer": "Roblox", "clues": ["make your own games", "Robux currency", "blocky avatars"] },
-        { "answer": "Pokemon", "clues": ["gotta catch 'em all", "Pikachu", "Poke Balls"] },
-        { "answer": "Elden Ring", "clues": ["made by FromSoftware", "'YOU DIED'", "the Lands Between"] },
-        { "answer": "Stardew Valley", "clues": ["run a little farm", "cozy pixel life", "marry a villager"] },
-        { "answer": "Animal Crossing", "clues": ["island life", "Tom Nook's loans", "catch bugs and fish"] },
-        { "answer": "God of War", "clues": ["Kratos and Atreus", "Norse mythology", "the Leviathan Axe"] },
-        { "answer": "The Sims", "clues": ["control little people", "'Sul Sul!'", "build a dream house"] }
+        {
+          "answer": "Minecraft",
+          "clues": [
+            "build with blocks",
+            "creepers explode",
+            "survival and creative mode"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Fortnite",
+          "clues": [
+            "the Battle Bus",
+            "build walls fast",
+            "Victory Royale"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Among Us",
+          "clues": [
+            "find the impostor",
+            "emergency meeting",
+            "'red is kinda sus'"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "The Legend of Zelda",
+          "clues": [
+            "Link versus Ganon",
+            "the Master Sword",
+            "the kingdom of Hyrule"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "answer": "Grand Theft Auto",
+          "clues": [
+            "open-world crime",
+            "steal any car",
+            "Los Santos"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Super Mario",
+          "clues": [
+            "a plumber in red",
+            "stomps Goombas",
+            "saves Princess Peach"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Call of Duty",
+          "clues": [
+            "first-person shooter",
+            "Warzone",
+            "a yearly military franchise"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Roblox",
+          "clues": [
+            "make your own games",
+            "Robux currency",
+            "blocky avatars"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Pokemon",
+          "clues": [
+            "gotta catch 'em all",
+            "Pikachu",
+            "Poke Balls"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Elden Ring",
+          "clues": [
+            "made by FromSoftware",
+            "'YOU DIED'",
+            "the Lands Between"
+          ],
+          "difficulty": "hard"
+        },
+        {
+          "answer": "Stardew Valley",
+          "clues": [
+            "run a little farm",
+            "cozy pixel life",
+            "marry a villager"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "answer": "Animal Crossing",
+          "clues": [
+            "island life",
+            "Tom Nook's loans",
+            "catch bugs and fish"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "answer": "God of War",
+          "clues": [
+            "Kratos and Atreus",
+            "Norse mythology",
+            "the Leviathan Axe"
+          ],
+          "difficulty": "medium"
+        },
+        {
+          "answer": "The Sims",
+          "clues": [
+            "control little people",
+            "'Sul Sul!'",
+            "build a dream house"
+          ],
+          "difficulty": "easy"
+        },
+        {
+          "answer": "Tetris",
+          "difficulty": "easy",
+          "clues": [
+            "falling blocks",
+            "clear a full line",
+            "came out of the Soviet Union"
+          ]
+        },
+        {
+          "answer": "Pac-Man",
+          "difficulty": "easy",
+          "clues": [
+            "eat all the dots",
+            "four ghosts chase you",
+            "a yellow circle in a maze"
+          ]
+        },
+        {
+          "answer": "Angry Birds",
+          "difficulty": "easy",
+          "clues": [
+            "a slingshot",
+            "knock down the green pigs",
+            "collapsing towers"
+          ]
+        },
+        {
+          "answer": "Candy Crush",
+          "difficulty": "easy",
+          "clues": [
+            "match three sweets",
+            "lives that refill over time",
+            "\"Sugar crush!\""
+          ]
+        },
+        {
+          "answer": "Subway Surfers",
+          "difficulty": "easy",
+          "clues": [
+            "run along the tracks",
+            "dodge the oncoming train",
+            "a hoverboard and a spray can"
+          ]
+        },
+        {
+          "answer": "Temple Run",
+          "difficulty": "easy",
+          "clues": [
+            "swipe to turn",
+            "the monkeys are right behind you",
+            "grab the idol and run"
+          ]
+        },
+        {
+          "answer": "Sonic the Hedgehog",
+          "difficulty": "easy",
+          "clues": [
+            "collect golden rings",
+            "very fast, very blue",
+            "loop-the-loops"
+          ]
+        },
+        {
+          "answer": "Mario Kart",
+          "difficulty": "easy",
+          "clues": [
+            "banana peels on the track",
+            "the blue shell hits whoever is first",
+            "Rainbow Road"
+          ]
+        },
+        {
+          "answer": "Clash of Clans",
+          "difficulty": "easy",
+          "clues": [
+            "build and upgrade a village",
+            "join a clan and raid",
+            "barbarians and archers"
+          ]
+        },
+        {
+          "answer": "Free Fire",
+          "difficulty": "easy",
+          "clues": [
+            "a ten-minute battle royale",
+            "built for low-end phones",
+            "huge in Brazil, India and Indonesia"
+          ]
+        },
+        {
+          "answer": "PUBG",
+          "difficulty": "easy",
+          "clues": [
+            "100 players, one island",
+            "the circle keeps shrinking",
+            "\"winner winner, chicken dinner\""
+          ]
+        },
+        {
+          "answer": "Ludo King",
+          "difficulty": "easy",
+          "clues": [
+            "roll a six to start",
+            "four tokens race home",
+            "a board game that went mobile"
+          ]
+        },
+        {
+          "answer": "Street Fighter",
+          "difficulty": "medium",
+          "clues": [
+            "\"Hadouken!\"",
+            "best of three rounds",
+            "Ryu and Chun-Li"
+          ]
+        },
+        {
+          "answer": "Mortal Kombat",
+          "difficulty": "medium",
+          "clues": [
+            "\"Finish him!\"",
+            "a ninja with a chain spear",
+            "famously gory finishers"
+          ]
+        },
+        {
+          "answer": "Need for Speed",
+          "difficulty": "medium",
+          "clues": [
+            "street racing at night",
+            "outrun the police",
+            "tune and respray your car"
+          ]
+        },
+        {
+          "answer": "Tomb Raider",
+          "difficulty": "medium",
+          "clues": [
+            "an archaeologist with two pistols",
+            "ancient ruins and booby traps",
+            "Lara Croft"
+          ]
+        },
+        {
+          "answer": "Resident Evil",
+          "difficulty": "medium",
+          "clues": [
+            "zombies and a sinister corporation",
+            "never enough ammo",
+            "Raccoon City"
+          ]
+        },
+        {
+          "answer": "Assassins Creed",
+          "difficulty": "medium",
+          "clues": [
+            "a hidden blade in the sleeve",
+            "leap of faith into a hay cart",
+            "reliving an ancestor’s memories"
+          ]
+        },
+        {
+          "answer": "Halo",
+          "difficulty": "medium",
+          "clues": [
+            "a soldier in green power armour",
+            "a ring-shaped world",
+            "Master Chief"
+          ]
+        },
+        {
+          "answer": "Counter-Strike",
+          "difficulty": "medium",
+          "clues": [
+            "plant or defuse the bomb",
+            "buy your weapons each round",
+            "terrorists versus counter-terrorists"
+          ]
+        },
+        {
+          "answer": "League of Legends",
+          "difficulty": "medium",
+          "clues": [
+            "five a side, three lanes",
+            "destroy the enemy Nexus",
+            "last-hitting minions"
+          ]
+        },
+        {
+          "answer": "Valorant",
+          "difficulty": "medium",
+          "clues": [
+            "agents with abilities",
+            "plant the spike",
+            "tactical shooter, five versus five"
+          ]
+        },
+        {
+          "answer": "Fall Guys",
+          "difficulty": "medium",
+          "clues": [
+            "wobbly jellybeans",
+            "an obstacle course game show",
+            "grab the crown"
+          ]
+        },
+        {
+          "answer": "Mobile Legends",
+          "difficulty": "medium",
+          "clues": [
+            "a phone MOBA",
+            "ten minutes a match",
+            "enormous across Southeast Asia"
+          ]
+        },
+        {
+          "answer": "Genshin Impact",
+          "difficulty": "medium",
+          "clues": [
+            "anime-styled open world",
+            "pull for characters",
+            "elemental reactions"
+          ]
+        },
+        {
+          "answer": "Plants vs Zombies",
+          "difficulty": "medium",
+          "clues": [
+            "defend the lawn",
+            "sunflowers make sun",
+            "peashooters"
+          ]
+        },
+        {
+          "answer": "The Witcher 3",
+          "difficulty": "hard",
+          "clues": [
+            "a white-haired monster hunter",
+            "Gwent is the card game inside it",
+            "based on Polish novels"
+          ]
+        },
+        {
+          "answer": "Red Dead Redemption",
+          "difficulty": "hard",
+          "clues": [
+            "the dying days of the Wild West",
+            "your horse is your best friend",
+            "a gang falling apart"
+          ]
+        },
+        {
+          "answer": "Dark Souls",
+          "difficulty": "hard",
+          "clues": [
+            "\"YOU DIED\"",
+            "rest at a bonfire",
+            "punishingly hard on purpose"
+          ]
+        },
+        {
+          "answer": "Portal",
+          "difficulty": "hard",
+          "clues": [
+            "a gun that shoots two doorways",
+            "a passive-aggressive AI",
+            "\"the cake is a lie\""
+          ]
+        },
+        {
+          "answer": "Half-Life",
+          "difficulty": "hard",
+          "clues": [
+            "a physicist with a crowbar",
+            "an experiment goes very wrong",
+            "he never says a word"
+          ]
+        },
+        {
+          "answer": "The Last of Us",
+          "difficulty": "hard",
+          "clues": [
+            "a fungus ends civilisation",
+            "a smuggler escorts a teenage girl",
+            "clickers hunt by sound"
+          ]
+        },
+        {
+          "answer": "Uncharted",
+          "difficulty": "hard",
+          "clues": [
+            "a treasure hunter who talks too much",
+            "cliffs, ledges and collapsing ruins",
+            "Nathan Drake"
+          ]
+        },
+        {
+          "answer": "Cyberpunk 2077",
+          "difficulty": "hard",
+          "clues": [
+            "Night City",
+            "chrome implants",
+            "Keanu Reeves is in it"
+          ]
+        },
+        {
+          "answer": "Hollow Knight",
+          "difficulty": "hard",
+          "clues": [
+            "a tiny bug with a nail",
+            "an underground kingdom of insects",
+            "hand-drawn and very hard"
+          ]
+        },
+        {
+          "answer": "Doom",
+          "difficulty": "hard",
+          "clues": [
+            "demons invade a Mars base",
+            "shotgun, chainsaw, no dialogue",
+            "the grandfather of the shooter"
+          ]
+        }
       ]
     }
   ]
